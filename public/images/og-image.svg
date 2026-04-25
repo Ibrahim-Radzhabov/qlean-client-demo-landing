@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="ogbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAFAF9"/>
+      <stop offset="100%" stop-color="#F0EFEB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogbg)"/>
+  <!-- Decorative orbs -->
+  <circle cx="200" cy="100" r="200" fill="#5D7A6B" opacity="0.06"/>
+  <circle cx="1000" cy="500" r="250" fill="#C9A97E" opacity="0.08"/>
+  <!-- Logo -->
+  <text x="600" y="260" text-anchor="middle" font-family="Georgia, serif" font-size="96" font-weight="700" fill="#5D7A6B">Чисто</text>
+  <!-- Tagline -->
+  <text x="600" y="340" text-anchor="middle" font-family="system-ui, sans-serif" font-size="32" fill="#8A8A8A">Профессиональная уборка в Москве</text>
+  <!-- Accent line -->
+  <rect x="540" y="370" width="120" height="4" rx="2" fill="#C9A97E"/>
+  <!-- Stats -->
+  <text x="400" y="450" text-anchor="middle" font-family="system-ui, sans-serif" font-size="48" font-weight="700" fill="#2D2D2D">4.9</text>
+  <text x="400" y="485" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#8A8A8A">рейтинг</text>
+  <text x="600" y="450" text-anchor="middle" font-family="system-ui, sans-serif" font-size="48" font-weight="700" fill="#2D2D2D">5000+</text>
+  <text x="600" y="485" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#8A8A8A">заказов</text>
+  <text x="800" y="450" text-anchor="middle" font-family="system-ui, sans-serif" font-size="48" font-weight="700" fill="#2D2D2D">2019</text>
+  <text x="800" y="485" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#8A8A8A">с нами с</text>
+  <!-- Bottom accent -->
+  <rect y="610" width="1200" height="20" fill="#5D7A6B"/>
+</svg>

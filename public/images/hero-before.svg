@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg-b" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8E4DC"/>
+      <stop offset="100%" stop-color="#DDD8CE"/>
+    </linearGradient>
+    <linearGradient id="wall-b" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E2DDD5"/>
+      <stop offset="100%" stop-color="#D8D2C8"/>
+    </linearGradient>
+    <linearGradient id="floor-b" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C4BBA8"/>
+      <stop offset="100%" stop-color="#B5AC98"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Wall -->
+  <rect width="1920" height="1080" fill="url(#wall-b)"/>
+  <!-- Floor -->
+  <rect y="680" width="1920" height="400" fill="url(#floor-b)"/>
+  <line x1="0" y1="680" x2="1920" y2="680" stroke="#BFB8A8" stroke-width="2"/>
+
+  <!-- Window with dirty streaks -->
+  <rect x="740" y="120" width="440" height="340" rx="8" fill="#C8D8D0" stroke="#A8A090" stroke-width="4"/>
+  <rect x="752" y="132" width="204" height="158" fill="#B8CCBF"/>
+  <rect x="964" y="132" width="204" height="158" fill="#B8CCBF"/>
+  <rect x="752" y="298" width="204" height="150" fill="#B8CCBF"/>
+  <rect x="964" y="298" width="204" height="150" fill="#B8CCBF"/>
+  <!-- Streaks on window -->
+  <path d="M790 140 Q810 220 780 290" stroke="#A0B8A8" stroke-width="3" fill="none" opacity="0.5"/>
+  <path d="M1000 140 Q1030 200 1010 280" stroke="#A0B8A8" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M880 150 Q900 240 870 310" stroke="#A0B8A8" stroke-width="2" fill="none" opacity="0.3"/>
+  <path d="M1100 160 Q1120 250 1090 340" stroke="#A0B8A8" stroke-width="3" fill="none" opacity="0.4"/>
+
+  <!-- Messy table -->
+  <rect x="200" y="480" width="500" height="20" rx="4" fill="#8B7E6A"/>
+  <rect x="220" y="500" width="12" height="180" fill="#8B7E6A"/>
+  <rect x="680" y="500" width="12" height="180" fill="#8B7E6A"/>
+
+  <!-- Dirty dishes on table -->
+  <ellipse cx="340" cy="470" rx="50" ry="18" fill="#C4BAA8" stroke="#A89880" stroke-width="2"/>
+  <ellipse cx="340" cy="465" rx="40" ry="14" fill="#D0C8B4"/>
+  <ellipse cx="460" cy="472" rx="35" ry="12" fill="#B8AE9C" stroke="#A89880" stroke-width="2"/>
+  <rect x="500" y="440" width="60" height="40" rx="4" fill="#A09482" opacity="0.7"/>
+  <rect x="380" y="450" width="30" height="30" rx="2" fill="#B0A590" opacity="0.6"/>
+
+  <!-- Dust particles -->
+  <circle cx="600" cy="300" r="2" fill="#B8B0A0" opacity="0.6"/>
+  <circle cx="1300" cy="250" r="3" fill="#B8B0A0" opacity="0.5"/>
+  <circle cx="1500" cy="400" r="2" fill="#B8B0A0" opacity="0.4"/>
+  <circle cx="400" cy="350" r="2.5" fill="#B8B0A0" opacity="0.5"/>
+  <circle cx="1100" cy="500" r="2" fill="#B8B0A0" opacity="0.3"/>
+  <circle cx="800" cy="600" r="3" fill="#B8B0A0" opacity="0.4"/>
+  <circle cx="1600" cy="300" r="2" fill="#B8B0A0" opacity="0.5"/>
+
+  <!-- Stains on floor -->
+  <ellipse cx="500" cy="800" rx="80" ry="30" fill="#B0A890" opacity="0.4"/>
+  <ellipse cx="1200" cy="850" rx="60" ry="25" fill="#A8A090" opacity="0.35"/>
+  <ellipse cx="900" cy="780" rx="50" ry="20" fill="#B0A890" opacity="0.3"/>
+
+  <!-- Messy shelf on wall -->
+  <rect x="1250" y="280" width="400" height="14" rx="3" fill="#A89880"/>
+  <rect x="1250" y="200" width="400" height="14" rx="3" fill="#A89880"/>
+  <!-- Items on shelves tilted -->
+  <rect x="1280" y="230" width="40" height="50" rx="3" fill="#C4BAA8" transform="rotate(-8 1300 255)"/>
+  <rect x="1340" y="225" width="30" height="55" rx="3" fill="#B8AE9C" transform="rotate(5 1355 252)"/>
+  <rect x="1400" y="235" width="50" height="45" rx="3" fill="#D0C8B4" transform="rotate(-3 1425 257)"/>
+  <rect x="1300" y="308" width="35" height="45" rx="2" fill="#C4BAA8" transform="rotate(7 1317 330)"/>
+  <rect x="1370" y="300" width="55" height="40" rx="2" fill="#B0A890" transform="rotate(-5 1397 320)"/>
+  <rect x="1500" y="310" width="30" height="50" rx="2" fill="#C8C0B0" transform="rotate(10 1515 335)"/>
+
+  <!-- Scattered items on floor -->
+  <rect x="1100" y="720" width="80" height="50" rx="4" fill="#C4BAA8" transform="rotate(15 1140 745)" opacity="0.7"/>
+  <rect x="300" y="750" width="60" height="35" rx="3" fill="#B8AE9C" transform="rotate(-10 330 767)" opacity="0.6"/>
+  <circle cx="1500" cy="760" r="20" fill="#C8C0B0" opacity="0.5"/>
+
+  <!-- Cobweb in corner -->
+  <path d="M0 0 Q80 20 160 0" stroke="#D0C8B8" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M0 0 Q20 80 0 160" stroke="#D0C8B8" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M0 0 Q60 60 120 120" stroke="#D0C8B8" stroke-width="1" fill="none" opacity="0.3"/>
+
+  <!-- Overall dust haze overlay -->
+  <rect width="1920" height="1080" fill="#B8B0A0" opacity="0.06"/>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="wall-a" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8F7F4"/>
+      <stop offset="100%" stop-color="#F2F0EC"/>
+    </linearGradient>
+    <linearGradient id="floor-a" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E0D8C8"/>
+      <stop offset="100%" stop-color="#D4CCBC"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4E8E0"/>
+      <stop offset="100%" stop-color="#E8F0E8"/>
+    </linearGradient>
+    <linearGradient id="sunlight" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8E8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FFF8E8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Clean wall -->
+  <rect width="1920" height="1080" fill="url(#wall-a)"/>
+  <!-- Polished floor -->
+  <rect y="680" width="1920" height="400" fill="url(#floor-a)"/>
+  <line x1="0" y1="680" x2="1920" y2="680" stroke="#D0C8B8" stroke-width="2"/>
+
+  <!-- Floor shine reflections -->
+  <ellipse cx="600" cy="820" rx="200" ry="60" fill="white" opacity="0.08"/>
+  <ellipse cx="1300" cy="800" rx="250" ry="50" fill="white" opacity="0.06"/>
+
+  <!-- Clean sparkling window -->
+  <rect x="740" y="120" width="440" height="340" rx="8" fill="#D4E8E0" stroke="#B8C8C0" stroke-width="4"/>
+  <rect x="752" y="132" width="204" height="158" fill="url(#sky)"/>
+  <rect x="964" y="132" width="204" height="158" fill="url(#sky)"/>
+  <rect x="752" y="298" width="204" height="150" fill="url(#sky)"/>
+  <rect x="964" y="298" width="204" height="150" fill="url(#sky)"/>
+  <!-- Window sparkles -->
+  <circle cx="800" cy="180" r="4" fill="white" opacity="0.8"/>
+  <circle cx="802" cy="178" r="2" fill="white"/>
+  <circle cx="1050" cy="330" r="3" fill="white" opacity="0.6"/>
+  <circle cx="920" cy="250" r="3" fill="white" opacity="0.5"/>
+
+  <!-- Sunlight beam from window -->
+  <polygon points="752,460 1168,460 1400,680 500,680" fill="url(#sunlight)"/>
+
+  <!-- Clean neat table -->
+  <rect x="200" y="480" width="500" height="20" rx="4" fill="#9B8E78"/>
+  <rect x="220" y="500" width="12" height="180" fill="#9B8E78"/>
+  <rect x="680" y="500" width="12" height="180" fill="#9B8E78"/>
+
+  <!-- Neatly placed items on table -->
+  <rect x="320" y="440" width="80" height="40" rx="6" fill="#5D7A6B" opacity="0.3"/>
+  <circle cx="500" cy="460" r="25" fill="#C9A97E" opacity="0.25" stroke="#C9A97E" stroke-width="2" stroke-opacity="0.3"/>
+  <!-- Small plant on table -->
+  <rect x="440" y="455" width="20" height="25" rx="3" fill="#8B7E6A"/>
+  <circle cx="450" cy="445" r="18" fill="#6d8e7b" opacity="0.7"/>
+  <circle cx="442" cy="438" r="12" fill="#5D7A6B" opacity="0.6"/>
+
+  <!-- Neat shelf on wall -->
+  <rect x="1250" y="280" width="400" height="14" rx="3" fill="#B8A888"/>
+  <rect x="1250" y="200" width="400" height="14" rx="3" fill="#B8A888"/>
+  <!-- Neatly arranged items on shelves -->
+  <rect x="1280" y="225" width="35" height="55" rx="3" fill="#D4D0C8"/>
+  <rect x="1325" y="230" width="30" height="50" rx="3" fill="#C8C4BC"/>
+  <rect x="1365" y="228" width="40" height="52" rx="3" fill="#E0DCD4"/>
+  <rect x="1440" y="235" width="50" height="45" rx="3" fill="#D8D4CC"/>
+  <rect x="1520" y="230" width="35" height="50" rx="3" fill="#CCC8C0"/>
+  <rect x="1290" y="300" width="45" height="50" rx="2" fill="#D4D0C8"/>
+  <rect x="1350" y="305" width="40" height="45" rx="2" fill="#C8C4BC"/>
+  <rect x="1420" y="302" width="55" height="48" rx="2" fill="#E0DCD4"/>
+  <rect x="1510" y="308" width="35" height="42" rx="2" fill="#D0CCC4"/>
+
+  <!-- Sparkle effects -->
+  <g opacity="0.7">
+    <line x1="340" y1="340" x2="340" y2="360" stroke="#5D7A6B" stroke-width="2" stroke-linecap="round"/>
+    <line x1="330" y1="350" x2="350" y2="350" stroke="#5D7A6B" stroke-width="2" stroke-linecap="round"/>
+    <line x1="1550" y1="440" x2="1550" y2="455" stroke="#C9A97E" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="1543" y1="447" x2="1557" y2="447" stroke="#C9A97E" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="900" y1="720" x2="900" y2="738" stroke="#5D7A6B" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="891" y1="729" x2="909" y2="729" stroke="#5D7A6B" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="1700" y1="200" x2="1700" y2="215" stroke="#C9A97E" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="1693" y1="207" x2="1707" y2="207" stroke="#C9A97E" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Subtle warm glow overlay -->
+  <rect width="1920" height="1080" fill="#FFF8E8" opacity="0.04"/>
+</svg>
