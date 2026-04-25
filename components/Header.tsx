@@ -45,7 +45,7 @@ export default function Header() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-14 sm:h-16">
             {/* Logo */}
-            <a href="#" className="flex items-center group transition-opacity hover:opacity-80" aria-label="Qlean">
+            <a href="#hero" className="flex items-center group transition-opacity hover:opacity-80" aria-label="Qlean">
               <span className="text-[26px] sm:text-[30px] font-extrabold tracking-[-0.04em] text-text leading-none">
                 Qlean<span className="text-accent">.</span>
               </span>

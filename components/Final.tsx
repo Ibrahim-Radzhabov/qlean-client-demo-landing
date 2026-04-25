@@ -90,7 +90,7 @@ export function Footer() {
         <div className="flex flex-col md:grid md:grid-cols-12 gap-10 md:gap-8 mb-12">
           {/* Brand Col */}
           <div className="md:col-span-4 lg:col-span-5 flex flex-col items-start order-1">
-            <a href="#" className="flex items-center group transition-opacity hover:opacity-80 mb-5" aria-label="Qlean">
+            <a href="#hero" className="flex items-center group transition-opacity hover:opacity-80 mb-5" aria-label="Qlean">
               <span className="text-[28px] font-extrabold tracking-[-0.04em] text-text leading-none">
                 Qlean<span className="text-accent">.</span>
               </span>

@@ -19,7 +19,7 @@ export default function StickyCTA() {
         return;
       }
 
-      if (scrollY > heroHeight * 0.8 && scrollY < pricingTop - window.innerHeight + 100) {
+      if (scrollY > heroHeight * 0.8 && scrollY < pricingTop + 200) {
         setIsVisible(true);
       } else {
         setIsVisible(false);
