@@ -62,9 +62,14 @@ export default function Hero() {
                 muted
                 loop
                 playsInline
-                preload="metadata"
-                poster="/images/hero-after-main.png"
+                preload="auto"
+                poster="/images/hero-poster.jpg"
               >
+                <source
+                  src="/video/hero-background-mobile.mp4"
+                  type="video/mp4"
+                  media="(max-width: 767px)"
+                />
                 <source src="/video/hero-background.mp4" type="video/mp4" />
               </video>
             </div>
